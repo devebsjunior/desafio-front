@@ -1,0 +1,7 @@
+@import url('./styles/variables.css');
+
+body {
+  margin: 0;
+  background-color: var(--color-bg-page);
+  font-family: var(--font-main);
+}

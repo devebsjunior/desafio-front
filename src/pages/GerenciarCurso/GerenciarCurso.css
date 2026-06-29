@@ -1,0 +1,260 @@
+:root {
+  --gc-green: #7cb342;
+  --gc-green-hover: #689f38;
+  --gc-navy: #1e293b;
+  --gc-border: #e2e8f0;
+  --gc-text: #334155;
+  --gc-text-light: #64748b;
+  --gc-bg-card: #ffffff;
+  --gc-bg-input: #f8fafc;
+}
+
+.gc-container {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  box-sizing: border-box;
+}
+
+.gc-header {
+  margin-bottom: 35px;
+}
+
+.gc-main-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--gc-navy);
+  margin: 0 0 14px 0;
+}
+
+.gc-title-highlight {
+  color: var(--gc-green);
+}
+
+.gc-title-divider {
+  width: 100%;
+  height: 4px;
+  background-color: var(--gc-green);
+  border-radius: 2px;
+}
+
+.gc-layout-grid {
+  display: grid;
+  grid-template-columns: 420px 1fr;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.gc-card-form,
+.gc-card-list {
+  background: var(--gc-bg-card);
+  border: 2px solid var(--gc-green);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02);
+}
+
+.gc-section-title {
+  font-size: 1.25rem;
+  color: var(--gc-navy);
+  margin: 0 0 20px 0;
+  border-bottom: 1px solid var(--gc-border);
+  padding-bottom: 12px;
+}
+
+.gc-section-title.green-title {
+  color: var(--gc-green);
+}
+
+.gc-icon-spacing {
+  margin-right: 8px;
+  color: var(--gc-green);
+}
+
+.gc-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.gc-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.gc-label {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--gc-text);
+}
+
+.gc-input,
+.gc-select,
+.gc-textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--gc-border);
+  border-radius: 6px;
+  font-size: 0.95rem;
+  background-color: var(--gc-bg-input);
+  box-sizing: border-box;
+  font-family: inherit;
+  transition: all 0.2s ease;
+}
+
+.gc-input:focus,
+.gc-select:focus,
+.gc-textarea:focus {
+  outline: none;
+  border-color: var(--gc-green);
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(124, 179, 66, 0.15);
+}
+
+.gc-textarea {
+  resize: vertical;
+}
+
+.gc-btn-submit {
+  background-color: var(--gc-green);
+  color: #ffffff;
+  border: none;
+  padding: 14px;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+  margin-top: 8px;
+}
+
+.gc-btn-submit:hover {
+  background-color: var(--gc-green-hover);
+}
+
+.gc-btn-submit:disabled {
+  background-color: #cbd5e1;
+  color: #94a3b8;
+  cursor: not-allowed;
+}
+
+.gc-input-error {
+  border-color: #ef4444 !important;
+  background-color: #fef2f2 !important;
+}
+
+.gc-table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.gc-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.gc-table th {
+  background-color: var(--gc-bg-input);
+  color: var(--gc-text-light);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 12px 16px;
+  border-bottom: 2px solid var(--gc-border);
+}
+
+.gc-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--gc-border);
+  font-size: 0.95rem;
+}
+
+.gc-table-bold-title {
+  font-weight: 600;
+  color: var(--gc-navy);
+}
+
+.gc-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  background-color: var(--gc-bg-input);
+  color: var(--gc-text);
+  text-transform: uppercase;
+}
+
+.badge-tecnologia {
+  background-color: #e0f2fe;
+  color: #0369a1;
+  border: 1px solid #bae6fd;
+}
+
+.badge-inovacao,
+.badge-inovacao {
+  background-color: #fef3c7;
+  color: #b45309;
+  border: 1px solid #fef08a;
+}
+
+.badge-marketing {
+  background-color: #fae8ff;
+  color: #a21caf;
+  border: 1px solid #e9d5ff;
+}
+
+.badge-empreendedorismo {
+  background-color: #e0e7ff;
+  color: #4338ca;
+  border: 1px solid #c7d2fe;
+}
+
+.badge-agro {
+  background-color: #dcfce7;
+  color: #15803d;
+  border: 1px solid #bbf7d0;
+}
+
+.gc-text-center {
+  text-align: center;
+}
+
+.gc-btn-edit {
+  background-color: #ffffff;
+  border: 1px solid var(--gc-border);
+  color: var(--gc-text);
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: all 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+}
+
+.gc-btn-edit:hover {
+  border-color: var(--gc-green);
+  color: var(--gc-green);
+  background-color: #f7fee7;
+}
+
+@media (max-width: 1024px) {
+  .gc-layout-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .gc-main-title {
+    font-size: 1.8rem;
+  }
+
+  .gc-card-form,
+  .gc-card-list {
+    padding: 16px;
+  }
+}

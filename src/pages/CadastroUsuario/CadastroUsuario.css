@@ -1,0 +1,252 @@
+:root {
+  --cu-green: #7cb342;
+  --cu-green-hover: #689f38;
+  --cu-navy: #1e293b;
+  --cu-border: #e2e8f0;
+  --cu-text: #334155;
+  --cu-text-light: #64748b;
+  --cu-bg-card: #ffffff;
+  --cu-bg-input: #f8fafc;
+}
+
+.cu-container {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  box-sizing: border-box;
+}
+
+.cu-header {
+  margin-bottom: 35px;
+}
+
+.cu-main-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--cu-navy);
+  margin: 0 0 14px 0;
+}
+
+.cu-title-highlight {
+  color: var(--cu-green);
+}
+
+.cu-title-divider {
+  width: 100%;
+  height: 4px;
+  background-color: var(--cu-green);
+  border-radius: 2px;
+}
+
+.cu-layout-grid {
+  display: grid;
+  grid-template-columns: 420px 1fr;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.cu-card-form,
+.cu-card-list {
+  background: var(--cu-bg-card);
+  border: 2px solid var(--cu-green);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02);
+}
+
+.cu-section-title {
+  font-size: 1.25rem;
+  color: var(--cu-navy);
+  margin: 0;
+  padding-bottom: 12px;
+}
+
+.cu-card-form .cu-section-title {
+  border-bottom: 1px solid var(--cu-border);
+  margin-bottom: 20px;
+}
+
+.cu-section-title.green-title {
+  color: var(--cu-green);
+}
+
+.cu-icon-spacing {
+  margin-right: 8px;
+  color: var(--cu-green);
+}
+
+.cu-list-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  border-bottom: 1px solid var(--cu-border);
+  padding-bottom: 12px;
+  margin-bottom: 20px;
+}
+
+.cu-search-box {
+  position: relative;
+  width: 280px;
+}
+
+.cu-search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--cu-text-light);
+  font-size: 0.9rem;
+}
+
+.cu-search-input {
+  width: 100%;
+  padding: 8px 12px 8px 34px;
+  border: 1px solid var(--cu-border);
+  border-radius: 6px;
+  font-size: 0.88rem;
+  background-color: var(--cu-bg-input);
+  box-sizing: border-box;
+  transition: all 0.2s ease;
+}
+
+.cu-search-input:focus {
+  outline: none;
+  border-color: var(--cu-green);
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(124, 179, 66, 0.12);
+}
+
+.cu-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.cu-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cu-label {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--cu-text);
+}
+
+.cu-input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--cu-border);
+  border-radius: 6px;
+  font-size: 0.95rem;
+  background-color: var(--cu-bg-input);
+  box-sizing: border-box;
+  transition: all 0.2s ease;
+}
+
+.cu-input:focus {
+  outline: none;
+  border-color: var(--cu-green);
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(124, 179, 66, 0.15);
+}
+
+.cu-btn-submit {
+  background-color: var(--cu-green);
+  color: #ffffff;
+  border: none;
+  padding: 14px;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+  margin-top: 8px;
+}
+
+.cu-btn-submit:hover {
+  background-color: var(--cu-green-hover);
+}
+
+.cu-btn-submit:disabled {
+  background-color: #cbd5e1;
+  color: #94a3b8;
+  cursor: not-allowed;
+}
+
+.cu-input-error {
+  border-color: #ef4444 !important;
+  background-color: #fef2f2 !important;
+}
+
+.cu-table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.cu-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.cu-table th {
+  background-color: var(--cu-bg-input);
+  color: var(--cu-text-light);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 12px 16px;
+  border-bottom: 2px solid var(--cu-border);
+}
+
+.cu-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--cu-border);
+  font-size: 0.95rem;
+}
+
+.cu-table-bold-name {
+  font-weight: 600;
+  color: var(--cu-navy);
+}
+
+.cu-table-email-text {
+  color: var(--cu-text-light);
+}
+
+.cu-empty-msg {
+  color: var(--cu-text-light);
+  font-style: italic;
+  text-align: center;
+  padding: 24px !important;
+}
+
+@media (max-width: 1024px) {
+  .cu-layout-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .cu-main-title {
+    font-size: 1.8rem;
+  }
+
+  .cu-card-form,
+  .cu-card-list {
+    padding: 16px;
+  }
+
+  .cu-list-header-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cu-search-box {
+    width: 100%;
+  }
+}

@@ -1,0 +1,219 @@
+.matriculas-list-container {
+    width: 100%;
+    margin: 0 auto;
+    padding: 40px 5%;
+    box-sizing: border-box;
+    font-family: var(--font-main, sans-serif);
+    color: var(--color-text-main, #2d3748);
+    min-height: 100vh;
+}
+
+.matriculas-list-title {
+    font-size: 2.2rem;
+    color: var(--color-primary, #1a202c);
+    margin-bottom: 32px;
+    border-bottom: 3px solid var(--color-secondary-green, #48bb78);
+    padding-bottom: 12px;
+    display: inline-block;
+    width: 100%;
+    font-weight: 300;
+}
+
+.title-highlight {
+    color: var(--color-dark-green, #2f855a);
+    font-weight: 400;
+}
+
+.user-filter-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background-color: #ffffff;
+    padding: 24px 32px;
+    border-radius: 16px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    border: 1px solid var(--color-border, #e2e8f0);
+}
+
+.filter-label {
+    font-size: 1.05rem;
+    font-weight: 400;
+    color: var(--color-primary, #1a202c);
+}
+
+.select-aluno-custom {
+    padding: 14px 20px;
+    background-color: #f5f8fa;
+    border: 1px solid var(--color-border, #e2e8f0);
+    border-radius: 8px;
+    font-size: 1rem;
+    width: 100%;
+    max-width: 500px;
+    color: var(--color-primary, #1a202c);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.select-aluno-custom:focus {
+    outline: none;
+    border-color: var(--color-secondary-green, #48bb78);
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(72, 187, 120, 0.15);
+}
+
+.matriculas-grid-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.inscricao-card {
+    background-color: #f8fafc;
+    border: 1px solid var(--color-secondary-green, #48bb78);
+    border-radius: 14px;
+    padding: 24px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.01);
+    transition: transform 0.2s ease;
+}
+
+.inscricao-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.03);
+}
+
+.inscricao-header {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 16px;
+    border-bottom: 1px solid var(--color-border, #e2e8f0);
+    padding-bottom: 14px;
+}
+
+.inscricao-course-title {
+    font-size: 1.4rem;
+    color: var(--color-primary, #1a202c);
+    margin: 0;
+    font-weight: 500;
+}
+
+.course-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.75rem;
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    width: fit-content;
+}
+
+.badge-icon {
+    font-size: 0.85rem;
+}
+
+.badge-inovação {
+    background-color: #f1ebfe;
+    color: #6f42c1;
+}
+
+.badge-tecnologia {
+    background-color: #e6f2ff;
+    color: #007bff;
+}
+
+.badge-marketing {
+    background-color: #fde6f0;
+    color: #d63384;
+}
+
+.badge-empreendedorismo {
+    background-color: #ffeeda;
+    color: #fd7e14;
+}
+
+.badge-agro {
+    background-color: #e2f7e7;
+    color: #28a745;
+}
+
+.inscricao-body {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.inscricao-info-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.row-icon {
+    font-size: 1rem;
+    color: var(--color-secondary-green, #48bb78);
+    background-color: #e2f7e7;
+    padding: 8px;
+    border-radius: 50%;
+    width: 16px;
+    height: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.row-label {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--color-text-muted, #718096);
+}
+
+.row-value {
+    display: block;
+    font-size: 1rem;
+    color: var(--color-primary, #1a202c);
+    font-weight: 400;
+}
+
+.state-info-box {
+    text-align: center;
+    padding: 60px 20px;
+    color: var(--color-text-muted, #718096);
+    background-color: #f8fafc;
+    border-radius: 12px;
+    border: 1px solid var(--color-border, #e2e8f0);
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.state-icon {
+    font-size: 3rem;
+    color: var(--color-secondary-green, #48bb78);
+    opacity: 0.6;
+}
+
+.state-info-box.empty {
+    border-color: #cbd5e0;
+}
+
+@media (min-width: 768px) {
+    .matriculas-grid-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1100px) {
+    .matriculas-grid-list {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

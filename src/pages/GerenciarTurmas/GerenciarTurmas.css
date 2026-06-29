@@ -1,0 +1,389 @@
+:root {
+  --gt-green: #7cb342;
+  --gt-green-hover: #689f38;
+  --gt-navy: #1e293b;
+  --gt-border: #e2e8f0;
+  --gt-text: #334155;
+  --gt-text-light: #64748b;
+  --gt-bg: #ffffff;
+  --gt-bg-alt: #f8fafc;
+}
+
+.gt-container {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  box-sizing: border-box;
+}
+
+.gt-header {
+  margin-bottom: 35px;
+}
+
+.gt-main-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--gt-navy);
+  margin: 0 0 14px 0;
+}
+
+.gt-title-highlight {
+  color: var(--gt-green);
+}
+
+.gt-title-divider {
+  width: 100%;
+  height: 4px;
+  background-color: var(--gt-green);
+  border-radius: 2px;
+}
+
+.gt-layout-grid {
+  display: grid;
+  grid-template-columns: 420px 1fr;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.gt-card-form,
+.gt-card-list {
+  background: var(--gt-bg);
+  border: 2px solid var(--gt-green);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02);
+}
+
+.gt-form-title,
+.gt-list-title {
+  font-size: 1.25rem;
+  color: var(--gt-navy);
+  margin: 0 0 20px 0;
+  border-bottom: 1px solid var(--gt-border);
+  padding-bottom: 12px;
+}
+
+.gt-icon-spacing {
+  margin-right: 8px;
+  color: var(--gt-green);
+}
+
+.gt-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.gt-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.gt-label {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--gt-text);
+}
+
+.gt-input,
+.gt-select,
+.gt-textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--gt-border);
+  border-radius: 6px;
+  font-size: 0.95rem;
+  background-color: var(--gt-bg-alt);
+  box-sizing: border-box;
+  font-family: inherit;
+  transition: all 0.2s ease;
+}
+
+.gt-input:focus,
+.gt-select:focus,
+.gt-textarea:focus {
+  outline: none;
+  border-color: var(--gt-green);
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(124, 179, 66, 0.15);
+}
+
+.gt-textarea {
+  height: 80px;
+  resize: vertical;
+}
+
+.gt-form-row-double {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.gt-form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.gt-btn {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  transition: background-color 0.15s ease;
+}
+
+.gt-btn-save {
+  background-color: var(--gt-green);
+  color: #ffffff;
+}
+
+.gt-btn-save:hover {
+  background-color: var(--gt-green-hover);
+}
+
+.gt-btn-cancel {
+  background-color: #e2e8f0;
+  color: #475569;
+}
+
+.gt-btn-cancel:hover {
+  background-color: #cbd5e1;
+}
+
+.gt-table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.gt-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.gt-table th {
+  background-color: var(--gt-bg-alt);
+  color: var(--gt-text-light);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 12px 16px;
+  border-bottom: 2px solid var(--gt-border);
+}
+
+.gt-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--gt-border);
+  font-size: 0.95rem;
+}
+
+.gt-table-turma-title {
+  font-weight: 600;
+  color: var(--gt-navy);
+}
+
+.gt-table-curso-sub {
+  font-size: 0.82rem;
+  color: var(--gt-text-light);
+  margin-top: 2px;
+}
+
+.gt-table-date-text,
+.gt-table-vagas-text {
+  font-size: 0.88rem;
+  color: var(--gt-text);
+  white-space: nowrap;
+}
+
+.gt-sub-icon {
+  margin-right: 6px;
+  color: #94a3b8;
+  width: 14px;
+}
+
+.gt-status-badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.gt-mobile-list {
+  display: none;
+}
+
+
+
+.badge-disponivel {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+.badge-encerrado {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+.gt-text-center {
+  text-align: center;
+}
+
+.gt-action-buttons-group {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.gt-action-btn {
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--gt-border);
+  border-radius: 6px;
+  background-color: #ffffff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  transition: all 0.15s ease;
+}
+
+.btn-gt-edit:hover {
+  border-color: #3b82f6;
+  color: #3b82f6;
+  background-color: #eff6ff;
+}
+
+.btn-gt-close:hover {
+  border-color: #f59e0b;
+  color: #f59e0b;
+  background-color: #fef3c7;
+}
+
+.btn-gt-delete:hover {
+  border-color: #ef4444;
+  color: #ef4444;
+  background-color: #fef2f2;
+}
+
+.gt-table tr.gt-row-closed td {
+  background-color: #f8fafc;
+}
+
+.gt-row-closed .gt-table-turma-title {
+  color: #94a3b8;
+  text-decoration: line-through;
+}
+
+.gt-empty-msg {
+  color: var(--gt-text-light);
+  font-style: italic;
+  text-align: center;
+  padding: 24px;
+}
+
+.gt-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  color: var(--gt-text-light);
+}
+
+.gt-spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid var(--gt-border);
+  border-top-color: var(--gt-green);
+  border-radius: 50%;
+  animation: gt-spin 1s infinite linear;
+  margin-bottom: 12px;
+}
+
+@keyframes gt-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 1024px) {
+  .gt-layout-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .gt-main-title {
+    font-size: 1.8rem;
+  }
+
+  .gt-form-row-double {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .gt-card-form,
+  .gt-card-list {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .gt-table-responsive {
+    display: none;
+  }
+
+  .gt-mobile-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .gt-mobile-card {
+    border: 1px solid var(--gt-border);
+    border-radius: 10px;
+    padding: 14px;
+    background: #fff;
+  }
+
+  .gt-mobile-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+  }
+
+  .gt-mobile-body p {
+    margin: 4px 0;
+    font-size: 0.9rem;
+
+  }
+
+  .gt-mobile-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .gt-mobile-actions button {
+    flex: 1;
+    padding: 8px;
+    border: none;
+    border-radius: 6px;
+    background: var(--gt-green);
+    color: #fff;
+    cursor: pointer;
+
+  }
+
+
+}
